@@ -1,0 +1,316 @@
+/* Profile/User Management Page Styles */
+.profile-container {
+    background-color: #0d1b2a;
+    color: white;
+    border-radius: 15px;
+    padding: 2rem;
+}
+
+.profile-header {
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    padding-bottom: 1rem;
+    margin-bottom: 2rem;
+}
+
+.profile-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: white;
+}
+
+.profile-subtitle {
+    color: rgba(255,255,255,0.7);
+    font-size: 1rem;
+    margin: 0;
+}
+
+/* Tab Styles */
+.nav-tabs {
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    margin-bottom: 2rem;
+}
+
+.nav-tabs .nav-link {
+    color: rgba(255,255,255,0.7);
+    border: none;
+    border-radius: 8px 8px 0 0;
+    padding: 0.75rem 1.5rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    background-color: transparent;
+}
+
+.nav-tabs .nav-link:hover {
+    color: white;
+    background-color: rgba(255,255,255,0.05);
+    border-color: transparent;
+}
+
+.nav-tabs .nav-link.active {
+    color: white;
+    background-color: #0b2239;
+    border-color: #0b2239;
+}
+
+.nav-tabs .nav-link.active:hover {
+    color: white;
+    background-color: #0b2239;
+}
+
+/* Table Styles */
+.table-responsive {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table {
+    background-color: rgba(255,255,255,0.05);
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 0;
+}
+
+.table thead th {
+    background-color: rgba(232, 0, 0, 0.1);
+    border: none;
+    color: white;
+    font-weight: 600;
+    padding: 1rem;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+}
+
+.table tbody td {
+    border: none;
+    color: rgba(255,255,255,0.9);
+    vertical-align: middle;
+    padding: 1rem;
+}
+
+.table tbody tr {
+    transition: all 0.3s ease;
+}
+
+.table tbody tr:hover {
+    background-color: rgba(255,255,255,0.08);
+}
+
+/* Button Styles */
+.btn-custom {
+    border-radius: 25px;
+    padding: 0.5rem 1.5rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: none;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-primary-custom {
+    background-color: #0d1b2a;
+    color: white;
+    border: 2px solid #ffffff;
+}
+
+.btn-primary-custom:hover {
+    background-color: #1a2633;
+    color: white;
+}
+
+.btn-success-custom {
+    background-color: #0d1b2a;
+    color: #28a745;
+    border: 2px solid #28a745;
+}
+
+.btn-success-custom:hover {
+    background-color: #1a2633;
+    color: #28a745;
+}
+
+.btn-warning-custom {
+    background-color: #0d1b2a;
+    color: #ffc107;
+    border: 2px solid #ffc107;
+}
+
+.btn-warning-custom:hover {
+    background-color: #1a2633;
+    color: #ffc107;
+}
+
+.btn-danger-custom {
+    background-color: #0d1b2a;
+    color: #dc3545;
+    border: 2px solid #dc3545;
+}
+
+.btn-danger-custom:hover {
+    background-color: #1a2633;
+    color: #dc3545;
+}
+
+/* Modal Styles */
+.modal-content {
+    background-color: #0d1b2a;
+    color: white;
+    border: none;
+    border-radius: 15px;
+}
+
+.modal-header {
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    padding: 1.5rem;
+}
+
+.modal-title {
+    font-weight: 700;
+    font-size: 1.25rem;
+}
+
+.modal-body {
+    padding: 1.5rem;
+}
+
+.modal-footer {
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding: 1.5rem;
+}
+
+.btn-close-white {
+    filter: invert(1);
+}
+
+/* Form Styles */
+.form-control {
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.2);
+    color: white;
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    background-color: rgba(255,255,255,0.15);
+    border-color: #ffffff;
+    color: white;
+    box-shadow: 0 0 0 0.2rem rgba(255,255,255,0.25);
+}
+
+/* Role Badge */
+.role-badge {
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.role-manager {
+    background-color: #0d1b2a;
+    color: white;
+    border: 1px solid #ffffff;
+}
+
+.role-supplier {
+    background-color: #0d1b2a;
+    color: #28a745;
+    border: 1px solid #28a745;
+}
+
+/* Alert Styles */
+.alert {
+    border-radius: 10px;
+    border: none;
+    padding: 1rem 1.5rem;
+}
+
+.alert-danger {
+    background-color: rgba(220, 53, 69, 0.2);
+    color: #dc3545;
+    border: 1px solid #dc3545;
+}
+
+.alert-success {
+    background-color: rgba(40, 167, 69, 0.2);
+    color: #28a745;
+    border: 1px solid #28a745;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .profile-container {
+        padding: 1rem;
+    }
+
+    .profile-title {
+        font-size: 1.5rem;
+    }
+
+    .table-responsive {
+        font-size: 0.8rem;
+    }
+
+    .btn-custom {
+        padding: 0.4rem 1rem;
+        font-size: 0.9rem;
+    }
+
+    .modal-dialog {
+        margin: 0.5rem;
+    }
+}
+
+/* Animation */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.profile-container {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+.table tbody tr {
+    animation: fadeInUp 0.4s ease-out;
+}
+
+.table tbody tr:nth-child(1) { animation-delay: 0.1s; }
+.table tbody tr:nth-child(2) { animation-delay: 0.2s; }
+.table tbody tr:nth-child(3) { animation-delay: 0.3s; }
+.table tbody tr:nth-child(4) { animation-delay: 0.4s; }
+.table tbody tr:nth-child(5) { animation-delay: 0.5s; }
+
+/* Loading spinner for AJAX */
+.spinner-border-sm {
+    width: 1rem;
+    height: 1rem;
+}
+
+/* Custom scrollbar */
+.table-responsive::-webkit-scrollbar {
+    height: 8px;
+}
+
+.table-responsive::-webkit-scrollbar-track {
+    background-color: rgba(255,255,255,0.1);
+    border-radius: 10px;
+}
+
+.table-responsive::-webkit-scrollbar-thumb {
+    background-color: #0d1b2a;
+    border-radius: 10px;
+}
+
+.table-responsive::-webkit-scrollbar-thumb:hover {
+    background-color: #1a2633;
+}

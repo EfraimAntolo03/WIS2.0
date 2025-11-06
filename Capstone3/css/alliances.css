@@ -1,0 +1,270 @@
+/* Include dashboard.css styles */
+@import "dashboard.css";
+
+/* Price Display Styling */
+.price-display {
+  font-weight: 600;
+  color: #28a745;
+  font-size: 0.9rem;
+  background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
+  padding: 4px 8px;
+  border-radius: 6px;
+  border: 1px solid #c3e6cb;
+  display: inline-block;
+  min-width: 80px;
+  text-align: center;
+}
+
+/* Total Price Display in Modal */
+#total_price_display {
+  background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+  border: 2px solid #2196f3;
+  border-radius: 8px;
+  padding: 12px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+#total_price_display strong {
+  color: #1976d2;
+  font-size: 1rem;
+}
+
+#total_price_display .price-display {
+  font-size: 1.1rem;
+  padding: 6px 12px;
+  background: linear-gradient(135deg, #4caf50 0%, #388e3c 100%);
+  color: white;
+  border: none;
+  min-width: 100px;
+}
+
+/* Items & Storage specific styles */
+.search-section {
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.item-card {
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.item-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.item-photo {
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.badge {
+  font-size: 0.875rem;
+  padding: 0.5rem 0.75rem;
+}
+
+.search-input-group {
+  position: relative;
+}
+
+.search-input-group .btn {
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+}
+
+.filter-section {
+  background: #ffffff;
+  border: 1px solid #e3e6f0;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.no-image-placeholder {
+  background: #f8f9fa;
+  border: 2px dashed #dee2e6;
+  border-radius: 8px;
+  padding: 2rem;
+  text-align: center;
+}
+
+.card-img-top-container {
+  position: relative;
+  overflow: hidden;
+}
+
+.card-img-top {
+  transition: transform 0.3s ease;
+}
+
+.item-card:hover .card-img-top {
+  transform: scale(1.05);
+}
+
+.card-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+}
+
+.card-text {
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+.btn-primary {
+  background-color: #4e73df;
+  border-color: #4e73df;
+}
+
+.btn-primary:hover {
+  background-color: #375a7f;
+  border-color: #375a7f;
+}
+
+/* Modal styles */
+.modal-content {
+  border-radius: 10px;
+  border: none;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.modal-header {
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #dee2e6;
+  border-radius: 10px 10px 0 0;
+}
+
+/* Sold item styles */
+.sold-item {
+  opacity: 0.7;
+  position: relative;
+}
+
+.sold-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(220, 53, 69, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+
+.sold-badge {
+  background: #dc3545;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+.sold-item .card-img-top {
+  filter: grayscale(100%);
+}
+
+.sold-item .card-title {
+  color: #6c757d;
+}
+
+/* Action button styles */
+.btn-warning {
+  background-color: #ffc107;
+  border-color: #ffc107;
+}
+
+.btn-warning:hover {
+  background-color: #e0a800;
+  border-color: #d39e00;
+}
+
+.btn-danger {
+  background-color: #dc3545;
+  border-color: #dc3545;
+}
+
+.btn-danger:hover {
+  background-color: #c82333;
+  border-color: #bd2130;
+}
+
+/* Pagination styles */
+.pagination {
+  margin-bottom: 0;
+}
+
+.page-link {
+  color: #4e73df;
+  border-color: #dee2e6;
+  padding: 0.5rem 0.75rem;
+}
+
+.page-link:hover {
+  color: #2e59d9;
+  background-color: #e3f2fd;
+  border-color: #dee2e6;
+}
+
+.page-item.active .page-link {
+  background-color: #4e73df;
+  border-color: #4e73df;
+  color: white;
+}
+
+.page-item.disabled .page-link {
+  color: #6c757d;
+  background-color: #fff;
+  border-color: #dee2e6;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .search-section .col-md-6,
+  .search-section .col-md-3 {
+    margin-bottom: 0.5rem;
+  }
+  
+  .item-card {
+    margin-bottom: 1rem;
+  }
+  
+  .card-img-top-container {
+    height: 150px !important;
+  }
+  
+  .sold-badge {
+    font-size: 0.9rem;
+    padding: 6px 12px;
+  }
+}
+
+@media (max-width: 576px) {
+  .card-img-top-container {
+    height: 120px !important;
+  }
+  
+  .card-title {
+    font-size: 0.9rem;
+  }
+  
+  .card-text {
+    font-size: 0.8rem;
+  }
+  
+  .sold-badge {
+    font-size: 0.8rem;
+    padding: 4px 8px;
+  }
+}

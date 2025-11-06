@@ -1,0 +1,24 @@
+/* Include dashboard.css styles */
+@import "dashboard.css";
+
+/* Suppliers specific styles */
+.supplier-card {
+  transition: transform 0.3s;
+}
+
+.supplier-card:hover {
+  transform: translateY(-5px);
+}
+
+.supplier-info {
+  margin-bottom: 1rem;
+}
+
+.supplier-info p {
+  margin-bottom: 0.5rem;
+}
+
+.supplier-info i {
+  margin-right: 10px;
+  color: #4e73df;
+}
